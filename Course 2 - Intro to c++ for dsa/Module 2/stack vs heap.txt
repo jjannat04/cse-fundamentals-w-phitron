@@ -1,0 +1,67 @@
+
+Stack Memory vs Heap Memory
+1. Definition
+
+Stack Memory:
+A region of memory used for static memory allocation. It stores function calls, local variables, and control data. The stack operates in a Last In, First Out (LIFO) manner.
+
+Heap Memory:
+A region of memory used for dynamic memory allocation. It allows objects or variables to persist beyond the scope of the function that created them.
+
+2. Allocation & Deallocation
+
+Stack:
+
+Automatically managed by the operating system.
+Memory is allocated when a function is called and deallocated when the function exits.
+Limited in size, typically defined by the system.
+
+Heap:
+
+Managed manually by the programmer using functions like malloc, calloc, realloc in C, or new/delete in C++.
+Memory must be explicitly freed by the programmer to prevent memory leaks.
+Larger in size compared to the stack.
+
+3. Lifetime
+
+Stack:
+
+Memory is short-lived and tied to the execution of functions. Once the function call is complete, the memory is released.
+Heap:
+
+Memory remains allocated until explicitly freed, allowing objects to live beyond the function scope.
+4. Speed
+
+Stack:
+
+Faster access due to direct memory management by the CPU.
+Simple structure makes it efficient.
+Heap:
+
+Slower access because memory is allocated dynamically and may require searching for available space.
+5. Fragmentation
+
+Stack:
+
+No fragmentation as memory allocation is contiguous.
+Heap:
+
+Prone to fragmentation due to the dynamic nature of allocations and deallocations.
+6. Size Limitations
+
+Stack:
+
+Limited size, typically smaller than the heap. If you exceed the stack size, it results in a stack overflow.
+Heap:
+
+Larger in size but limited by system memory. Improper management can lead to heap overflow.
+7. Common Uses
+
+Stack:
+
+Local variables, function parameters, and control data.
+Recursive function calls.
+Heap:
+
+Objects or data structures that need to be shared across functions.
+Large data sets or data with unpredictable sizes.
